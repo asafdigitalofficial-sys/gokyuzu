@@ -1,0 +1,6 @@
+{
+  "name": "GökYüzü",
+  "description": "Günlük hava tahminleri, saatlik güncellemeler ve favori şehir takibi sunan modern ve şık bir hava durumu uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
